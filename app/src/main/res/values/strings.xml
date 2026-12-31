@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">微信录屏录音</string>
+    <string name="accessibility_description">用于在微信视频/语音通话期间让本应用与微信同时使用麦克风，录下通话声音（外放收音）。本服务不会读取、收集或操作任何界面内容。</string>
+</resources>
