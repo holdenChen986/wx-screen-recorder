@@ -1,6 +1,9 @@
 # 微信录屏录音（WxScreenRec）— 项目 Wiki
 
 > 每次会话开工先读本文件，有变更（架构、配置、坑点）后及时回写。
+>
+> **GitHub 仓库**：https://github.com/holdenChen986/wx-screen-recorder （分支 `main`，公开仓库）
+> 推送方式：本机 Windows 凭据管理器已存 `git:https://github.com` 凭据（Git Credential Manager 自动认证）；Git 用 `D:\AndroidDev\tools\git\cmd\git.exe`，推送前清掉 `HTTP_PROXY/HTTPS_PROXY` 等代理变量。
 
 ## 1. 项目背景与目标
 
