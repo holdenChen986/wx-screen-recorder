@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="page">
+  <div class="statusbar">
+    <span>23:12</span>
+    <span class="sb-icons">
+      <svg width="14" height="12" viewBox="0 0 14 12"><rect x="0" y="8" width="2.5" height="4" rx="0.6" fill="#1C1B1F"/><rect x="3.8" y="6" width="2.5" height="6" rx="0.6" fill="#1C1B1F"/><rect x="7.6" y="3.5" width="2.5" height="8.5" rx="0.6" fill="#1C1B1F"/><rect x="11.4" y="1" width="2.5" height="11" rx="0.6" fill="#1C1B1F"/></svg>
+      <svg width="15" height="12" viewBox="0 0 24 24"><path fill="#1C1B1F" d="M1,9 l2,2 c5,-4.5 13,-4.5 18,0 l2,-2 C16.5,3.5 7.5,3.5 1,9 z M5,13 l2,2 c3,-2.7 7,-2.7 10,0 l2,-2 C15,9.3 9,9.3 5,13 z M9,17 l3,3 3,-3 c-1.7,-1.5 -4.3,-1.5 -6,0 z"/></svg>
+      <svg width="22" height="12" viewBox="0 0 22 12"><rect x="0.5" y="1" width="18" height="10" rx="2.5" fill="none" stroke="#1C1B1F" stroke-width="1.2"/><rect x="2.2" y="2.7" width="12.5" height="6.6" rx="1.2" fill="#1C1B1F"/><rect x="19.8" y="4" width="1.8" height="4" rx="0.9" fill="#1C1B1F"/></svg>
+    </span>
+  </div>
+  <div class="viewport">
+    <div class="content">
+      <div>
+        <div class="h1">微信录屏录音</div>
+        <div class="sub">先开始录制，再打开微信视频；通话时请打开扬声器外放</div>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <span class="dot idle"></span>
+          <span class="status-title">未在录制</span>
+        </div>
+        <button class="btn primary"><span class="play"></span><span class="btn-label">开始录制</span></button>
+        <div class="check-row">
+          <span class="checkbox"><svg width="12" height="12" viewBox="0 0 24 24"><path fill="#fff" d="M9,16.17 L4.83,12 l-1.42,1.41 L9,19 21,7 l-1.41,-1.41 z"/></svg></span>
+          <span>录制声音（麦克风外录，通话时需开免提）</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">准备事项</div>
+        <div class="perm">
+          <span class="perm-icon"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#2E7D32" d="M9,16.17 L4.83,12 l-1.42,1.41 L9,19 21,7 l-1.41,-1.41 z"/></svg></span>
+          <div class="perm-text"><div class="perm-label">麦克风录音权限</div><div class="perm-state ok">已授权</div></div>
+        </div>
+        <div class="perm">
+          <span class="perm-icon"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#2E7D32" d="M9,16.17 L4.83,12 l-1.42,1.41 L9,19 21,7 l-1.41,-1.41 z"/></svg></span>
+          <div class="perm-text"><div class="perm-label">通知权限（显示停止按钮）</div><div class="perm-state ok">已授权</div></div>
+        </div>
+        <div class="perm">
+          <span class="perm-icon"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#E65100" d="M1,21 h22 L12,2 1,21 z M13,18 h-2 v-2 h2 v2 z M13,14 h-2 v-4 h2 v4 z"/></svg></span>
+          <div class="perm-text"><div class="perm-label">无障碍并发录音（微信通话时同时用麦克风）</div><div class="perm-state warn">未开启（通话中录音可能被系统静音）</div></div>
+          <span class="text-btn">去开启</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="tips-head">
+          <svg width="20" height="20" viewBox="0 0 24 24"><path fill="#07C160" d="M12,2 C6.48,2 2,6.48 2,12 s4.48,10 10,10 10,-4.48 10,-10 S17.52,2 12,2 z M13,17 h-2 v-6 h2 v6 z M13,9 h-2 V7 h2 v2 z"/></svg>
+          <span class="card-title">使用说明与限制</span>
+        </div>
+        <div class="tip"><span class="bullet">•</span><span class="tip-text">画面：通过系统录屏授权（MediaProjection）录制屏幕，可录到微信视频画面；若个别机型/版本出现黑屏，说明系统或微信禁止截屏，无法绕过。</span></div>
+        <div class="tip"><span class="bullet">•</span><span class="tip-text">对方声音：通话语音流受系统保护，应用无法直接内录；需在通话时打开扬声器，用麦克风把外放声音录进来（请勿戴耳机/蓝牙）。</span></div>
+        <div class="tip"><span class="bullet">•</span><span class="tip-text">自己的声音：麦克风会同时录到。</span></div>
+        <div class="tip"><span class="bullet">•</span><span class="tip-text">并发录音：开启上方“无障碍并发录音”后，本应用可与微信同时占用麦克风；未开启时，微信通话期间系统可能让本应用录到静音。</span></div>
+        <div class="tip"><span class="bullet">•</span><span class="tip-text">录制中切到微信即可，停止可下拉通知栏点“停止”；录制文件保存在应用专属目录，可在下方播放、分享或删除。</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">录制文件（1）</div>
+        <div class="file-row">
+          <div class="file-info">
+            <div class="file-name">WxRec_20261231_231205.mp4</div>
+            <div class="file-meta">18.6 MB · 12-31 23:12</div>
+          </div>
+          <div class="file-actions">
+            <span class="icon-btn"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#49454F" d="M8,5 v14 l11,-7 z"/></svg></span>
+            <span class="icon-btn"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#49454F" d="M18,16.08 c-0.76,0 -1.44,0.3 -1.96,0.77 L8.91,12.7 c0.05,-0.23 0.09,-0.46 0.09,-0.7 s-0.04,-0.47 -0.09,-0.7 l7.05,-4.11 c0.54,0.5 1.25,0.81 2.04,0.81 1.66,0 3,-1.34 3,-3 s-1.34,-3 -3,-3 -3,1.34 -3,3 c0,0.24 0.04,0.47 0.09,0.7 L8.04,9.81 C7.5,9.31 6.79,9 6,9 c-1.66,0 -3,1.34 -3,3 s1.34,3 3,3 c0.79,0 1.5,-0.31 2.04,-0.81 l7.12,4.16 c-0.05,0.21 -0.08,0.43 -0.08,0.65 0,1.61 1.31,2.92 2.92,2.92 s2.92,-1.31 2.92,-2.92 -1.31,-2.92 -2.92,-2.92 z"/></svg></span>
+            <span class="icon-btn"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#49454F" d="M6,19 c0,1.1 0.9,2 2,2 h8 c1.1,0 2,-0.9 2,-2 V7 H6 v12 z M19,4 h-3.5 l-1,-1 h-5 l-1,1 H5 v2 h14 V4 z"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="home-indicator"></div>
+</div>
+</body></html>

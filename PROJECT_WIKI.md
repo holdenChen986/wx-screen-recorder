@@ -72,7 +72,10 @@ app/src/main/res/
   drawable/ic_launcher_foreground.xml、ic_stat_rec.xml、ic_stat_stop.xml
   mipmap-anydpi-v26/ic_launcher*.xml 自适应图标
 app/src/test/java/com/chenbc/wxscreenrec/RecordingUtilsTest.kt  7 个单元测试
+docs/mockups/                  界面预览 HTML 源文件（style.css + 5 个页面）
+docs/screenshots/              界面预览图 1080×2400（01-home / 02-recording / 03-dialog / 04-notification / 05-files）
 dist/WxScreenRec-v1.0.0-debug.apk  交付 APK
+README.md                      GitHub 首页说明（界面预览、使用步骤、权限、FAQ、构建、免责声明）
 ```
 
 ### 录制流程
@@ -98,6 +101,9 @@ dist/WxScreenRec-v1.0.0-debug.apk  交付 APK
 - [x] Compose 界面：开始/停止、计时、准备事项（录音/通知/无障碍）、说明与限制、录制文件播放/分享/删除
 - [x] 单元测试 7/7 通过；`:app:assembleDebug` 成功；Lint 0 errors / 2 条轻微 warning（allowBackup 弃用提示、mipmap-anydpi-v26 目录提示）
 - [x] 产物：`dist/WxScreenRec-v1.0.0-debug.apk`（debug 签名，SHA-256 证书 `9b09e673...`）
+- [x] GitHub 仓库与推送（https://github.com/holdenChen986/wx-screen-recorder）
+- [x] README.md（界面预览 + 使用说明 + 权限 + FAQ + 构建 + 免责声明）
+- [x] 界面预览截图 5 张（无真机/模拟器，用 HTML mockup 按 Compose 实际布局还原，Edge 无头渲染 1080×2400）
 
 ## 6. 待办
 
@@ -115,3 +121,4 @@ dist/WxScreenRec-v1.0.0-debug.apk  交付 APK
 - **Compose 导入**：`isSystemInDarkTheme` 在 `androidx.compose.foundation` 包，不在 material3
 - **音频源选择**：`VOICE_COMMUNICATION`/`CAMCORDER` 会启用回声消除，把扬声器里的对方声音消掉；并发录音用 `MIC`（RootEncoder wiki 同样使用 MIC）
 - **录制旋转**：VirtualDisplay 在开始录制时按当前屏幕方向固定尺寸，录制中旋转屏幕可能画面方向不变/留黑边（MVP 已知限制）
+- **界面预览截图渲染**：本机无真机/模拟器，`docs/screenshots/*.png` 由 `docs/mockups/*.html` 经 Edge 无头渲染（360×800 CSS px × `--force-device-scale-factor=3` → 1080×2400），命令：`msedge.exe --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=3 --window-size=360,800 --screenshot=<png> file:///D:/AndroidDev/wxrec/docs/mockups/<page>.html`；真机实测后建议替换为真机截图
